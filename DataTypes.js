@@ -1,0 +1,11 @@
+console.log("Java script learning");
+var firstName="Subbareddy";
+var companyName="Nsr technologies";
+var mobileNumber=9876543210;
+var isAutomation=true;
+var hasPlaywrightExperience;
+console.log("First Name is:",firstName, typeof(firstName));
+console.log("Company Name is:",companyName, typeof(companyName));
+console.log("Mobile Number is:",mobileNumber, typeof(mobileNumber));
+console.log("Has Automation Experience:",isAutomation, typeof(isAutomation));
+console.log("Has Playwright Experience:",hasPlaywrightExperience, typeof(hasPlaywrightExperience));
